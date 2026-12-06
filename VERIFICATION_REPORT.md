@@ -1,4 +1,4 @@
-# Verification report (2026-12-06)
+# Verification report (06-12-2026) (DD-MM-YYYY)
 
 PASS 9 | FAIL 0 | UNVERIFIED 0 | OPEN (manual) 0
 
