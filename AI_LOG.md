@@ -66,4 +66,4 @@ Format: what the assistant did -> what was wrong -> how it was checked -> outcom
    - Margins are small (3.4 and 2.6 points).
    - Outside the patches, the mask also marks a shadowed hillside and building shadows as dark;
      recorded in the README.
-7. Read the README Limits section and sign off R8 in manual_checks.json.
+7. Read the README Limits section and signed off on R8 in manual_checks.json.
