@@ -1,0 +1,10 @@
+{
+  "R7": {
+    "status": "PASS",
+    "evidence": "Scene ICEYE_GG561C_20251109T000609Z_6974071_X55_SLED_GRD; --kind amplitude --enl 17 --window 4000 4000 2000 2000 --downsample 8, valley threshold -5.81 dB. Sea patch (1200 200 200 400) 93.4% dark, land patch (50 1000 200 400) 7.4% dark. Patches chosen before the method change. First run with Otsu failed (threshold 0.5 dB, 81% dark). Outside the patches: shadowed hillside top right and building shadows marked dark. Figure: docs/result.png"
+  },
+  "R8": {
+    "status": "PASS",
+    "evidence": "Read the readme file, especially the limits section and agree with it."
+  }
+}
